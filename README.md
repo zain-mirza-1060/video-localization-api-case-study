@@ -2,7 +2,7 @@
 
 > A REST API backend for a video localization platform that turns uploaded or linked media into transcripts, translations, subtitles and dubbed audio.
 
-**Period:** Aug 2022 – Nov 2026 · **Role:** <!-- your role --> · **Team:** <!-- team size -->
+**Period:** Aug 2022 – Nov 2026 · **Role:** Backend Engineer · **Team:** Product engineering team
 
 ## Overview
 
@@ -12,9 +12,9 @@ The service accepts media through direct-to-storage uploads or video links. It m
 
 ## My contribution
 
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
+- Built REST endpoints and queue-driven workers for transcription, translation, subtitles and dubbing
+- Implemented presigned and multipart uploads, plus credit checks and rate limiting as route decorators
+- Set up zero-downtime blue/green deploys with GitHub Actions, rollback scripts and pytest tests
 
 ## Architecture
 
